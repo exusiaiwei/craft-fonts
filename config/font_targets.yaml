@@ -1,0 +1,108 @@
+# 目标字体配置
+# 定义需要伪装的系统字体元信息
+
+microsoft_yahei:
+  family_name: "Microsoft YaHei"
+  legacy_family: "Microsoft YaHei"
+  postscript_name: "MicrosoftYaHei"
+  full_name: "Microsoft YaHei"
+  version: "Version 6.25"
+  copyright: "© Microsoft Corporation. All Rights Reserved."
+  trademark: "Microsoft YaHei is either a registered trademark or a trademark of Microsoft Corporation in the United States and/or other countries."
+  files:
+    - filename: "msyh.ttc"
+      weights:
+        - style: "Regular"
+          weight: 400
+        - style: "Bold"
+          weight: 700
+    - filename: "msyhl.ttc"
+      weights:
+        - style: "Light"
+          weight: 300
+
+microsoft_yahei_ui:
+  family_name: "Microsoft YaHei UI"
+  legacy_family: "Microsoft YaHei UI"
+  postscript_name: "MicrosoftYaHeiUI"
+  full_name: "Microsoft YaHei UI"
+  version: "Version 6.25"
+  copyright: "© Microsoft Corporation. All Rights Reserved."
+  trademark: "Microsoft YaHei UI is either a registered trademark or a trademark of Microsoft Corporation in the United States and/or other countries."
+  files:
+    - filename: "msyhui.ttc"
+      weights:
+        - style: "Regular"
+          weight: 400
+        - style: "Bold"
+          weight: 700
+
+segoe_ui:
+  family_name: "Segoe UI"
+  legacy_family: "Segoe UI"
+  postscript_name: "SegoeUI"
+  full_name: "Segoe UI"
+  version: "Version 5.62"
+  copyright: "© Microsoft Corporation. All Rights Reserved."
+  trademark: "Segoe is a trademark of the Microsoft group of companies."
+  files:
+    - filename: "segoeui.ttf"
+      weight: 400
+      style: "Regular"
+    - filename: "segoeuii.ttf"
+      weight: 400
+      style: "Italic"
+    - filename: "segoeuib.ttf"
+      weight: 700
+      style: "Bold"
+    - filename: "segoeuiz.ttf"
+      weight: 700
+      style: "Bold Italic"
+    - filename: "segoeuil.ttf"
+      weight: 300
+      style: "Light"
+    - filename: "seguili.ttf"
+      weight: 300
+      style: "Light Italic"
+    - filename: "seguisb.ttf"
+      weight: 600
+      style: "Semibold"
+    - filename: "seguisbi.ttf"
+      weight: 600
+      style: "Semibold Italic"
+    - filename: "segoeuisl.ttf"
+      weight: 350
+      style: "Semilight"
+    - filename: "seguisli.ttf"
+      weight: 350
+      style: "Semilight Italic"
+    - filename: "seguibl.ttf"
+      weight: 900
+      style: "Black"
+    - filename: "seguibli.ttf"
+      weight: 900
+      style: "Black Italic"
+
+segoe_ui_variable:
+  family_name: "Segoe UI Variable"
+  legacy_family: "Segoe UI Variable"
+  postscript_name: "SegoeUIVariable"
+  full_name: "Segoe UI Variable"
+  version: "Version 1.00"
+  copyright: "© Microsoft Corporation. All Rights Reserved."
+  trademark: "Segoe is a trademark of the Microsoft group of companies."
+  is_variable: true
+  axes:
+    - tag: "wght"
+      min: 100
+      default: 400
+      max: 700
+    - tag: "opsz"
+      min: 8
+      default: 14
+      max: 36
+  files:
+    - filename: "SegUIVar.ttf"
+      description: "Standard variable font"
+    - filename: "SegoeUI-VF.ttf"
+      description: "Alternate variable font file"

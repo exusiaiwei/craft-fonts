@@ -1,0 +1,21 @@
+[project]
+name = "craft-fonts"
+version = "0.1.0"
+description = "Windows系统字体替换工具 - 生成可替换微软雅黑和Segoe UI的自定义字体"
+authors = ["Your Name <you@example.com>"]
+channels = ["conda-forge"]
+platforms = ["win-64"]
+
+[tasks]
+run = "python -m src.main"
+build = "python build.py"
+
+[dependencies]
+python = ">=3.10"
+fonttools = ">=4.40.0"
+pyyaml = ">=6.0"
+
+[pypi-dependencies]
+rich = ">=13.0.0"
+questionary = ">=2.0.0"
+pyinstaller = ">=6.0.0"
