@@ -3,7 +3,7 @@
 **Windows 系统字体替换工具** - 合并中英文字体，生成可替换微软雅黑、Segoe UI 的自定义字体。
 
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## ✨ 功能特性
 
@@ -121,14 +121,13 @@ craft-fonts/
 
 ## ⚠️ 注意事项
 
-- 此工具仅供 **个人学习研究** 使用
 - 替换系统字体可能违反某些软件许可协议，请自行承担风险
 - 建议在替换前 **备份原始字体文件**
 - 某些应用可能对特定字体有依赖，替换后可能出现显示问题
 
 ## 📄 许可证
 
-MIT License - 详见 [LICENSE](LICENSE) 文件
+本项目的字体处理程序采用 [MITNC-1.0](LICENSE)。输入字体和合并后字体的使用、分发仍须遵守相应的字体许可。
 
 ## 🤝 贡献
 
